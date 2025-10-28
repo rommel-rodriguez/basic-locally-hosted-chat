@@ -1,0 +1,16 @@
+name: base
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - conda
+  - python=3.9
+  - ipython
+  - ca-certificates
+  - certifi
+  - openssl
+  - poetry
+  - conda-lock
+  - mamba
+  - jupyter
+prefix: /home/shadowthrone/miniconda3
